@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علــش | @GX1GX1</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: #0e1117;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            direction: rtl;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 16px;
+            background: rgba(30, 33, 40, 0.9);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(218, 165, 32, 0.2);
+        }
+        
+        @keyframes pulse-gold {
+            0% { transform: scale(1); box-shadow: 0 0 5px #FFD700; }
+            50% { transform: scale(1.05); box-shadow: 0 0 20px #FFD700; }
+            100% { transform: scale(1); box-shadow: 0 0 5px #FFD700; }
+        }
+        
+        .user-avatar {
+            display: block;
+            margin: 0 auto 20px auto;
+            border: 4px solid #FFD700;
+            border-radius: 50%;
+            animation: pulse-gold 2s infinite;
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #FFD700;
+            margin-bottom: 8px;
+            font-size: 2.2rem;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+        
+        .separator {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #DAA520, transparent);
+            margin: 25px 0;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #FFD700;
+            font-weight: bold;
+        }
+        
+        select, input {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 12px;
+            background-color: #1a1a1a;
+            color: #FFD700;
+            border: 1px solid #DAA520;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+        
+        select:focus, input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.3);
+        }
+        
+        .btn {
+            width: 100%;
+            padding: 16px;
+            border-radius: 12px;
+            background: linear-gradient(45deg, #FFD700, #DAA520);
+            color: black;
+            font-weight: bold;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+        
+        .btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .message {
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .success {
+            background-color: rgba(0, 200, 83, 0.2);
+            border-left: 4px solid #00C853;
+            color: #a5d6a7;
+        }
+        
+        .error {
+            background-color: rgba(244, 67, 54, 0.2);
+            border-left: 4px solid #F44336;
+            color: #ef9a9a;
+        }
+        
+        .warning {
+            background-color: rgba(255, 193, 7, 0.2);
+            border-left: 4px solid #FFC107;
+            color: #fff59d;
+        }
+        
+        .info {
+            background-color: rgba(33, 150, 243, 0.2);
+            border-left: 4px solid #2196F3;
+            color: #90caf9;
+        }
+        
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255, 215, 0, 0.3);
+            border-radius: 50%;
+            border-top-color: #FFD700;
+            animation: spin 1s ease-in-out infinite;
+        }
+        
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        
+        .loading-container {
+            text-align: center;
+            padding: 20px;
+            color: #FFD700;
+        }
+        
+        footer {
+            text-align: center;
+            font-size: 12px;
+            color: #555;
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(85, 85, 85, 0.3);
+        }
+        
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://i.ibb.co/cXgRkRTf/6e37bd54624a0d987f097ff5bb04a58e.jpg" class="user-avatar" alt="صورة شخصية">
+        <h1>علـــش | GX1GX1</h1>
+        <p class="subtitle">رشق الخدمات الاجتماعية المتكاملة</p>
+        
+        <div class="separator"></div>
+        
+        <div class="form-group">
+            <label for="service">اختر الخدمة المطلوبة:</label>
+            <select id="service">
+                <option value="youtube">إعجابات يوتيوب</option>
+                <option value="tiktok_likes">إعجابات تيك توك</option>
+                <option value="instagram">حفظ منشور إنستغرام</option>
+                <option value="tiktok_views">مشاهدات تيك توك</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="url">ضع الرابط هنا 👇</label>
+            <input type="text" id="url" placeholder="https://..." dir="ltr">
+        </div>
+        
+        <button id="submitBtn" class="btn">بدأ</button>
+        
+        <div id="messagesContainer"></div>
+        
+        <div id="loading" class="loading-container hidden">
+            <div class="spinner"></div>
+            <p>جاري معالجة الطلب...</p>
+        </div>
+        
+        <div class="separator"></div>
+        
+        <footer>
+            تم التطوير بواسطة علش @GX1GX1
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const submitBtn = document.getElementById('submitBtn');
+            const serviceSelect = document.getElementById('service');
+            const urlInput = document.getElementById('url');
+            const messagesContainer = document.getElementById('messagesContainer');
+            const loadingElement = document.getElementById('loading');
+            
+            // دالة لعرض الرسائل
+            function showMessage(type, text) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = `message ${type}`;
+                
+                let icon = '';
+                switch(type) {
+                    case 'success': icon = '✅'; break;
+                    case 'error': icon = '⚠️'; break;
+                    case 'warning': icon = '⚠️'; break;
+                    case 'info': icon = '⏳'; break;
+                }
+                
+                messageDiv.innerHTML = `<span>${icon}</span> <span>${text}</span>`;
+                messagesContainer.appendChild(messageDiv);
+                
+                // إزالة الرسالة بعد 10 ثواني (عدا الرسائل الناجحة)
+                if (type !== 'success') {
+                    setTimeout(() => {
+                        messageDiv.remove();
+                    }, 10000);
+                }
+            }
+            
+            // دالة لتوليد IP عشوائي
+            function generateRandomIP() {
+                return Array.from({length: 4}, () => Math.floor(Math.random() * 256)).join('.');
+            }
+            
+            // دالة لمحاكاة إرسال الطلب
+            function simulateRequest(url, serviceType) {
+                return new Promise((resolve, reject) => {
+                    // محاكاة وقت الانتظار
+                    const waitTime = Math.floor(Math.random() * 5) + 3; // بين 3-7 ثواني
+                    
+                    setTimeout(() => {
+                        // نجاح عشوائي لمحاكاة الواقع (80% نجاح)
+                        const isSuccess = Math.random() > 0.2;
+                        
+                        if (isSuccess) {
+                            const randomIP = generateRandomIP();
+                            resolve(`تم الإرسال بنجاح بـ IP وهمي: ${randomIP}`);
+                        } else {
+                            reject("الموقع يطلب الانتظار. جرب لاحقاً أو غير الرابط.");
+                        }
+                    }, waitTime * 1000);
+                });
+            }
+            
+            // عند الضغط على الزر
+            submitBtn.addEventListener('click', async function() {
+                const url = urlInput.value.trim();
+                const service = serviceSelect.value;
+                
+                // التحقق من الرابط
+                if (!url) {
+                    showMessage('warning', 'يرجى إدخال الرابط أولاً!');
+                    return;
+                }
+                
+                // التحقق من صحة الرابط
+                if (!url.startsWith('http://') && !url.startsWith('https://')) {
+                    showMessage('warning', 'يرجى إدخال رابط صحيح يبدأ بـ http:// أو https://');
+                    return;
+                }
+                
+                // تعطيل الزر وإظهار المؤشر
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = 'جاري المعالجة...';
+                loadingElement.classList.remove('hidden');
+                
+                // إظهار رسالة الانتظار
+                const waitTime = Math.floor(Math.random() * 5) + 3;
+                showMessage('info', `⏳ جاري الانتظار ${waitTime} ثوانٍ لتجنب الحظر...`);
+                
+                try {
+                    // محاكاة إرسال الطلب
+                    const result = await simulateRequest(url, service);
+                    showMessage('success', result);
+                    
+                    // إعادة تعيين الحقول بعد نجاح العملية
+                    urlInput.value = '';
+                } catch (error) {
+                    showMessage('error', error);
+                } finally {
+                    // إعادة تفعيل الزر وإخفاء المؤشر
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = 'بدأ';
+                    loadingElement.classList.add('hidden');
+                }
+            });
+            
+            // السماح بالضغط على زر Enter في حقل الرابط
+            urlInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    submitBtn.click();
+                }
+            });
+            
+            // رسالة ترحيب أولية
+            setTimeout(() => {
+                showMessage('info', 'مرحباً! اختر الخدمة وأدخل الرابط ثم اضغط على "بدأ"');
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
